@@ -15,7 +15,7 @@ Autonomous AI security agent that monitors and analyzes smart contracts on Somni
 - AI: Somnia LLM Inference Agent (inferString)
 
 ## Live Demo
-[sentinel-xyz.vercel.app](https://sentinel-xyz.vercel.app)
+[sentinel.vercel.app](https://sentinel-one-weld.vercel.app/)
 
 ## Built for
 Somnia Agentathon — Encode Club 2026
